@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Playwright (vào core)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@playwright/test/cli.js",
+      "args": [
+        "test",
+        "tests/example.spec.ts",
+        "--headed",
+        "--workers=1",
+        "--timeout=0"
+      ],
+      "console": "integratedTerminal",
+      "skipFiles": []
+    }
+  ]
+}
